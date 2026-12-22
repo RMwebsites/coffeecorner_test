@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rmwebsites.github.io/coffeecorner_test/sitemap.xml
